@@ -1,0 +1,140 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* body, html {
+} */
+body
+{
+    background-color: #5E644B;
+    color: white;
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+}
+.header
+{
+    display: flex;
+    align-items: center;
+    gap: 450px;
+    padding: 50px 150px;
+}
+.header .logo img
+{
+    height: 30px;
+}
+.sections
+{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+.sections a
+{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 900;
+}
+.icons
+{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 20px;
+}
+.badge {
+  position: absolute;
+  top: 54px;
+  right: 231px;
+  background: red;
+  color: white;
+  font-size: 9px;
+  font-weight: 100;
+  padding: 2px 6px;
+  border-radius: 50%;
+  /* border: 1px solid white; */
+}
+.sections a:hover, .icons i:hover
+{
+    color: #D3D3D3;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.main {
+  position: relative;
+  display: inline-block;
+  margin: 40px 550px;
+}
+
+.title {
+  font-size: 330px;
+  font-weight: 1000;
+  margin: 0;
+  position: relative;
+  z-index: 1;             /* Keep text behind */
+  padding: 0px 80px;
+}
+
+#carImage {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 800px;
+  z-index: 2;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.footer
+{
+    position: absolute;
+    bottom: 90px;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 490px;
+    padding: 0 80px;
+}
+.footer .info h1
+{
+    padding-bottom: 10px;
+}
+.footer .info p
+{
+    font-size: 18px;
+}
+.footer .colors .circles 
+{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+.footer .colors .circles .circle
+{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.green { background-color: #444c34; }
+.blue  { background-color: #1e73be; }
+.pink  { background-color: #d98b94; }
+.beige { background-color: #f5f5e9; }
+
+.selected
+{
+  border: 1px solid white;
+}
+
+.footer .para
+{
+    font-size: 20px;
+    font-weight: 100;
+    line-height: 1.3;
+}
